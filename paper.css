@@ -1,0 +1,60 @@
+:root{--paper:#f8f5ec;--ink:#103e3b;--deep:#082d2b;--dim:#44645f;--rule:#becabf;--red:#b54328;--hot:#f3af45;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);text-rendering:optimizeLegibility}
+body.games{--ink:#272646;--deep:#151830;--red:#b13d21;--dim:#565471;--paper:#f8f3ea;--rule:#cfc3c2}
+header,main,footer{width:min(93%,1540px);margin-inline:auto}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+.skip{position:absolute;left:14px;top:-200px;background:var(--paper);padding:1em}.skip:focus{top:4px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+nav,.mark,header,.intro,footer,.heading{display:flex;align-items:center;justify-content:space-between}
+header{padding:21px 0 19px;border-bottom:1px solid var(--ink);gap:22px}
+.mark{gap:13px;color:var(--deep);font-weight:650;font-size:clamp(17px,1.6vw,24px);letter-spacing:-.035em}
+nav{gap:26px;color:var(--dim);font-size:15px;font-weight:500}
+nav a{padding:8px 0;text-decoration:none;border-bottom:2px solid transparent}
+nav a[aria-current],nav a:hover{border-color:var(--red);color:var(--deep)}
+.intro{padding:clamp(28px,3.6vw,58px) 0;gap:34px}
+.titles{flex:1}.over{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--red)}
+h1,h2{font-family:var(--serif);margin:0;font-weight:normal;line-height:1;color:var(--deep)}
+h1{font-size:clamp(65px,7.3vw,122px);letter-spacing:-.055em;margin-left:-.045em;margin-top:.065em}
+.intro p{font:italic clamp(22px,2.08vw,35px)/1.22 var(--serif);letter-spacing:-.025em;max-width:15.3em;flex:1.1;margin:0}
+.note{align-self:center;font-size:14px;display:grid;gap:12px;white-space:nowrap;margin-left:2vw}
+.note .over{font-size:10px;letter-spacing:.15em;color:var(--dim)}
+.art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.1vw,34px)}
+figure{margin:0;display:flex;flex-direction:column;gap:20px}
+.image{display:block;position:relative;cursor:zoom-in}
+img{display:block;width:100%;height:auto;background:#c1d1ca}
+.image:hover{outline:2px solid var(--ink);outline-offset:5px}
+.heading{justify-content:flex-start;align-items:baseline;gap:13px}
+.n{font:15px/1 'Courier New',monospace;letter-spacing:-.04em;color:var(--red);font-weight:700}
+h2{font-size:clamp(23px,2.03vw,36px);line-height:1.14;letter-spacing:-.036em}
+figcaption{flex:1;display:flex;flex-direction:column}
+figcaption p,footer p{color:var(--dim);max-width:48ch;font-size:15px;line-height:1.57;margin:.85em 0 1.16em}
+.view{font-size:13.5px;font-weight:600;margin-top:auto;align-self:flex-start}
+.view:hover{color:var(--red)}
+.view span{display:inline-block;margin-left:.24em}
+footer{margin-top:clamp(40px,5vw,80px);padding:22px 0 38px;border-top:1px solid var(--rule);gap:30px}
+footer p{font-size:13px;line-height:1.58;margin:0;max-width:none}footer b{font-weight:600;color:var(--ink)}footer p+p{text-align:right;flex-shrink:0}
+.games .art{grid-template-columns:1fr;gap:clamp(36px,4vw,64px)}
+.games figure{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(255px,1fr);align-items:center;gap:4.5%}
+.games figcaption{padding-right:7%}
+.games h2{font-size:clamp(34px,3.8vw,60px);line-height:1.05}
+.games .heading{display:block}.games .n{display:block;margin-bottom:18px;font-size:16px}
+.games figcaption p{font-size:clamp(16px,1.3vw,21px);line-height:1.54}
+@media(max-width:980px){
+ .intro{gap:23px}.intro p{font-size:22px}.note{display:none}
+ .heading{gap:8px}h2{font-size:24px}.games figure{grid-template-columns:1.7fr 1fr;gap:3%}.games figcaption{padding-right:0}
+}
+@media(max-width:730px){
+ header,main,footer{width:90%}
+ header{flex-wrap:wrap;padding:18px 0 0;gap:12px}
+ nav{margin-bottom:-1px;font-size:14px}.mark{font-size:20px}.mark svg{width:33px;height:33px}
+ .intro{display:grid;gap:17px;padding:30px 0 24px}.intro p{max-width:22em;font-size:22px}
+ .over{font-size:11px}.note{display:flex;align-items:center;margin-left:0;font-size:13px}
+ .art,.games .art{grid-template-columns:1fr;gap:42px}
+ figure,.games figure{display:flex;align-items:stretch;gap:17px}
+ .games .heading,.heading{display:flex;gap:10px}.games .n{margin:0}
+ h2,.games h2{font-size:clamp(28px,6.9vw,38px)}
+ figcaption p,.games figcaption p{font-size:16px;max-width:52ch}
+ footer{display:grid;gap:14px}footer p+p{text-align:left}
+}
+@media(min-width:501px) and (max-width:730px){header{padding-bottom:14px}nav{margin-bottom:0}}
